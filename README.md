@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--Test-wp--abecaleb.aem.page/
+- Live: https://main--Test-wp--aebcaleb.aem.live/
 
 ## Documentation
 
